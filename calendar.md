@@ -39,6 +39,7 @@ List of *upcoming & (projections of future) deadlines* for scholarships, interns
 | Oct 28 | Travel support for accepted submissions | [Neurology Japan](https://www.neurology-jp.org/neuro2027/en/abstract/travel_grants.html) Support letter is needed | |
 | Nov |  Travel support for accepted submissions  | WiML | 2025 ✅️ |
 | Nov |  Travel support for accepted submissions  | [AAAI Student Scholar Volunteer Program](https://aaai.org/conference/aaai/aaai-26/student-scholar-volunteer-program/)|
+| Nov 22 | Travel support for accepted digest| https://www.icpe-conf.org/main/re_student.htm |
 
 <details>
   
