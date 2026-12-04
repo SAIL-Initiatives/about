@@ -11,7 +11,7 @@ List of *upcoming & (projections of future) deadlines* for scholarships, interns
 | Jan, Feb, Mar, May, Jul, Sep, Nov (9th of noted months, AoE) | [ACM/ CHI](https://sigchi.org/resources/gary-marsden-travel-awards/) | Requires support letter from school's department |
 | Feb, Apr, Jun, Aug, Oct, Dec (15th of noted months, AoE) | [ACM Women](https://women.acm.org/scholarships) | Requires support letter from school's department |
 | Jan | Travel support for accepted submissions  | [Canadian Musculoskeletal travel grant](https://mskrehabnet.com/trainee-support-opportunities/)|
-| Feb | Travel support for accepted submissions  |[Singapore: Vaccine and Immunotherapy Congress](https://www.apvic.org/travel-grants)
+| Feb 19, 2027 | Travel support for accepted submissions  |[Singapore: Vaccine and Immunotherapy Congress](https://www.apvic.org/travel-grants)
 | Mar | Travel support for accepted submissions  | [Mozilla Foundation’s Democracy x AI Incubator](https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/democracy-ai-cohort/?utm_medium=social&utm_source=linkedin&utm_campaign=26-ai-democracy&utm_content=link_promo&utm_term=en)|
 | Mar 20 | [Int. Conf. on Sustainability Transitions 2025](https://www.transitionsnetwork.org/ist-2025/travel-support/) | |
 | Mar | Grant proposals| [Transition2scale](https://being-initiative.org/news/request-for-proposals-for-transition-to-scale-innovations/)
@@ -39,7 +39,7 @@ List of *upcoming & (projections of future) deadlines* for scholarships, interns
 | Oct 28 | Travel support for accepted submissions | [Neurology Japan](https://www.neurology-jp.org/neuro2027/en/abstract/travel_grants.html) Support letter is needed | |
 | Nov |  Travel support for accepted submissions  | WiML | 2025 ✅️ |
 | Nov |  Travel support for accepted submissions  | [AAAI Student Scholar Volunteer Program](https://aaai.org/conference/aaai/aaai-26/student-scholar-volunteer-program/)|
-| Nov 22 | Travel support for accepted digest| https://www.icpe-conf.org/main/re_student.htm |
+| Nov 22, 2026 | Travel support for accepted digest| https://www.icpe-conf.org/main/re_student.htm |
 
 <details>
   
