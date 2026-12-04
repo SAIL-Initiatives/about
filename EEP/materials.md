@@ -11,7 +11,7 @@ Building this page for quick access to low-bandwidth teaching materials for volu
 <details> 
 <summary>Getting to know your first learner [Click me]</summary> 
 
-- Tips for new volunteers: [slide deck coming soon](https://docs.google.com/presentation/d/1tRKUrDOY1y0P8orA-6wGKn4S93SbviQdus2DvSpqd3Y/)
+- Tips for new volunteers: [slide deck](https://docs.google.com/presentation/d/1tRKUrDOY1y0P8orA-6wGKn4S93SbviQdus2DvSpqd3Y/)
 
 - How we may introduce ourselves with ["Map of our classroom"](https://docs.google.com/presentation/d/1qFO88DO_fdIIeIBoMrizb-WGZw_cyp4lZe3um-4q7nU/)
 
