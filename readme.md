@@ -50,7 +50,7 @@ In parallel, we connect global advocates and researchers through **unfunded, com
 
 - 2025: June 21, 22, 28, 29 [virtual cocreation workshop](https://sail-initiatives.github.io/ccw/) 
 - 2026: Feb 14 [Kullaj-Making Virtual Co-Cooking Workshop](2026Kullaj) 
-- 2026: Nov 28/29[Luna's Virtual Cook-Along Fundraiser](https://sail-initiatives.github.io/cook-with-luna/)
+- 2026: Nov 28/29 [Luna's Virtual Cook-Along Fundraiser](https://sail-initiatives.github.io/cook-with-luna/)
 - 2027: virtual art workshop - please contact to join our planning committee
 
 Please email us to propose a topic, time and date of our next workshop at ccw4gaza@gmail.com
