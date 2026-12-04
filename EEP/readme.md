@@ -1,4 +1,4 @@
-[Home page](../)
+[Home page](https://sail-initiatives.github.io/about/)
 
 # English Empowerment Program
 
