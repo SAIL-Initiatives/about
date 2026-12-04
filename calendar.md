@@ -30,7 +30,7 @@ List of *upcoming & (projections of future) deadlines* for scholarships, interns
 | Aug 25 / Sep 15 | [Canadian Space Health Research Symposium](https://www.canadianspacehealth.ca/symposium/2026) | Only available to both undergraduate and graduate students, affiliated with a Canadian institution |
 | Aug 17 | $12,000 USD stipend over 8 weeks | [AI Alignment Foundation Research Fellowship](https://www.aialignmentfoundation.org/fellowship) | |
 | Aug 18 | Various | [HEADS-UP](https://professional.heart.org/en/meetings/international-stroke-conference/awards-and-lectures/isc-abstract-awards/heads-up-travel-awards-for-early-stage-investigators) | |
-| Aug 31 |  Travel support for accepted submissions  | [Montreal: Symposium on Model Accountability, Sustainability and Healthcare](https://smashcon.org/en/) | 2025 ✅️ |
+| Aug 31 |  Travel support for accepted submissions  | [Montreal: Symposium on Model Accountability, Sustainability and Healthcare](https://smashcon.org/en/) | 2025 ✅️ 2026 ✅️ |
 | Aug 31 | Grant proposal | https://europeanaifund.org/building-narrative-power-funding-and-learning-programme/ |
 | Aug 31 | Travel support for accepted submissions  for MSK | [2nd round of Canadian Musculoskeletal (MSK) travel grant](https://mskrehabnet.com/trainee-support-opportunities/) | |
 | Oct 9 | Travel support for presenting at NeurIPS 2026 | [Citadel](https://www.citadel.com/careers/programs-and-events/conference-travel-grant/apply-for-the-neurips-grant/)|
