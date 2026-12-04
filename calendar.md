@@ -6,14 +6,14 @@
 List of *upcoming & (projections of future) deadlines* for scholarships, internships, grants, etc.
 
 
-| Month | Type | Link | Notes | 
+| Month/date of deadline | Type | Link | Notes | 
 | :-- | :-- | :-- | :-- |
 | Jan, Feb, Mar, May, Jul, Sep, Nov (9th of noted months, AoE) | [ACM/ CHI](https://sigchi.org/resources/gary-marsden-travel-awards/) | Requires support letter from school's department |
 | Feb, Apr, Jun, Aug, Oct, Dec (15th of noted months, AoE) | [ACM Women](https://women.acm.org/scholarships) | Requires support letter from school's department |
 | Jan | Travel support for accepted submissions  | [Canadian Musculoskeletal travel grant](https://mskrehabnet.com/trainee-support-opportunities/)|
 | Feb 19, 2027 | Travel support for accepted submissions  |[Singapore: Vaccine and Immunotherapy Congress](https://www.apvic.org/travel-grants)
 | Mar | Travel support for accepted submissions  | [Mozilla Foundation’s Democracy x AI Incubator](https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/democracy-ai-cohort/?utm_medium=social&utm_source=linkedin&utm_campaign=26-ai-democracy&utm_content=link_promo&utm_term=en)|
-| Mar 20 | [Int. Conf. on Sustainability Transitions 2025](https://www.transitionsnetwork.org/ist-2025/travel-support/) | |
+| Jan 17, 2027 | [Int. Conf. on Sustainability Transitions 2027](https://www.transitionsnetwork.org/ist-2027/ist-2027-call-for-abstracts/) | |
 | Mar | Grant proposals| [Transition2scale](https://being-initiative.org/news/request-for-proposals-for-transition-to-scale-innovations/)
 | Mar | Travel support for accepted submissions  | [Singapore: International Association for Media and Communication Research](https://iamcr.org/singapore2025/travel-grant-application) |
 | Apr 13 | Travel support for accepted submissions | [Women in Computer Vision]( https://sites.google.com/view/wicv-cvpr-2026/) | |
