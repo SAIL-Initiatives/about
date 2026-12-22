@@ -63,18 +63,21 @@ https://docs.google.com/presentation/d/1ZIw9t3QYfTeGWVCOkcEpf-m2JrHpSljTepXLY2ee
 
 <details>
  
-<summary>Program for Cohort 1 [Click me]</summary>
+<summary>Sample curriculum  [Click me]</summary>
+
+*partly drawn from Cohort 1*
 
 - [Time - Part 1](https://docs.google.com/presentation/d/19PwkSqhXAysGrH6OMobvcMt032uN8HgcWcS2R0IVq0Q/)
 
-
+- [Weather - vocabs](https://drive.google.com/drive/u/2/folders/1BH54VCiM7ntUhG5pe39uiosRTHgLMrwU)
+- [Let's talk feelings - vocabs](https://drive.google.com/drive/u/2/folders/1BH54VCiM7ntUhG5pe39uiosRTHgLMrwU)
+ 
 - [My daily life](https://docs.google.com/presentation/d/1_2ESGdFNkYH0pMaLj4ACaK447TYGgTH0Yu6hJqKsppc)
 - [My family and friends](https://docs.google.com/presentation/d/1FxBSRZbG1gPbfccIK2wUp5Z1XLRPk-nPdmozx3jYdac/)
 - [Hobbies](https://docs.google.com/presentation/d/10zB0PwdCpaWo4t19QmPbmduXmiXVaFgdScyCTlsgQZQ/)
 - Ramadan Part 1 & 2
 - [Religious celebrations](https://docs.google.com/presentation/d/1COZxnc8WJVVCtfdMxFdqZ4eV7luyMBy2_I-N4_jr2Yo)
 
-# 
 - [Asmaa and Norway](https://docs.google.com/presentation/d/1s95rMw8HsHEQc7DcieCQZChl-WLnoFwAAft6z0ylb1I/)
 - [Ali and Qatar](https://docs.google.com/presentation/d/1n6hyrdMyFfs15xZ9UmFt_2TNRrKnHpJXPZ-XILoCvbM/)
 - Let's talk about the "Sunflower"
