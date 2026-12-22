@@ -101,8 +101,9 @@ https://docs.google.com/presentation/d/1ZIw9t3QYfTeGWVCOkcEpf-m2JrHpSljTepXLY2ee
 
 - https://archive.org/details/practical-english-for-arabic-speakers/page/55/mode/2up
 - [Sample from "Palestinian Colloquial Arabic Vocabulary"](https://drive.google.com/drive/u/2/folders/1xLOzqtZt2x57Hc1YfeoewSSfvCLf4yw2)
-
-
+- [Activities to practice phonics ](https://qqeng.net/english-for-young-learners-phonics-activities/)
+- [Tongue Twisters](https://docs.google.com/presentation/d/1xARwEngcTLm4atVb6S5IqU9HywzYr3LLQwHfz-iPphs) - Under construction
+ 
 <br/>
 <br/>
 <br/>
