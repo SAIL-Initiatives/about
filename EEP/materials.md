@@ -23,7 +23,7 @@ Building this page for quick access to low-bandwidth teaching materials for volu
  
 ## Icebreakers
 
-- [Visual search](https://docs.google.com/presentation/d/1TnWrgKTQTgm9xHSYEZUi95SrFrfYHVSqnsnhtZxfHvg/)
+See list below
 
 ## Light assessment
 
@@ -53,7 +53,7 @@ https://docs.google.com/presentation/d/1ZIw9t3QYfTeGWVCOkcEpf-m2JrHpSljTepXLY2ee
 
 3. **[Asychronous mode]** Learn with a *Pen pal*: for learners wanting to meet new friends from across the globe and practice writing
    
-4. Project-mentorships: e.g. proofreading resumes, applications 
+4. Mentoring youth projects: e.g. proofreading resumes, applications 
 
 </details>
 
@@ -102,7 +102,10 @@ https://docs.google.com/presentation/d/1ZIw9t3QYfTeGWVCOkcEpf-m2JrHpSljTepXLY2ee
 - https://archive.org/details/practical-english-for-arabic-speakers/page/55/mode/2up
 - [Sample from "Palestinian Colloquial Arabic Vocabulary"](https://drive.google.com/drive/u/2/folders/1xLOzqtZt2x57Hc1YfeoewSSfvCLf4yw2)
 - [Activities to practice phonics ](https://qqeng.net/english-for-young-learners-phonics-activities/)
-- [Tongue Twisters](https://docs.google.com/presentation/d/1xARwEngcTLm4atVb6S5IqU9HywzYr3LLQwHfz-iPphs) - Under construction
+
+## Phonetics 
+- [Analysing English Pronunciation](https://issuu.com/universitetsforlaget/docs/sider_fra_9788215050034_hannisdal_analysing_englis)
+- [Phonic-reading for easy readers](https://docs.google.com/presentation/d/1eNr56a3zgy0YYRZ1lO5SkEmKwzVA9IGKrFkaNbkoRQE)
  
 <br/>
 <br/>
@@ -110,16 +113,11 @@ https://docs.google.com/presentation/d/1ZIw9t3QYfTeGWVCOkcEpf-m2JrHpSljTepXLY2ee
 
 ---
 
-
-## Under construction
  
-Compiled by hand (not completed):
-- [Cultural heritage - Part 1](https://docs.google.com/presentation/d/1CpyQ237cdTunXj2g-SCTpTBtelroqcqT8_5SWRfWEj8/)
+## Virtual games
+- [Visual search](https://docs.google.com/presentation/d/1TnWrgKTQTgm9xHSYEZUi95SrFrfYHVSqnsnhtZxfHvg/)
+- [Tongue Twisters](https://docs.google.com/presentation/d/1xARwEngcTLm4atVb6S5IqU9HywzYr3LLQwHfz-iPphs) 
 
-## Emergency materials
-
-- [Phonic-reading for easy readers](https://docs.google.com/presentation/d/1eNr56a3zgy0YYRZ1lO5SkEmKwzVA9IGKrFkaNbkoRQE)
-- [What is "pen pal"?](https://docs.google.com/presentation/d/1GU-nvbI3roS4tBc0xHyTlZgY0qljjTUNrqCTheJ8Ozs) ***please do not circulate; sensitive content***
 
 <br/>
 
