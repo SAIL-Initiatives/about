@@ -65,29 +65,39 @@ https://docs.google.com/presentation/d/1ZIw9t3QYfTeGWVCOkcEpf-m2JrHpSljTepXLY2ee
  
 <summary>Program for Cohort 1 [Click me]</summary>
 
-- [Asmaa and Norway](https://docs.google.com/presentation/d/1s95rMw8HsHEQc7DcieCQZChl-WLnoFwAAft6z0ylb1I/)
-- [Ali and Qatar](https://docs.google.com/presentation/d/1n6hyrdMyFfs15xZ9UmFt_2TNRrKnHpJXPZ-XILoCvbM/)
-- [5 W's](https://docs.google.com/presentation/d/1CbiBo1gqiz7uagDuyLvGbro5AXA3EgfazfQ6UYL3t-c/)
-- [Fashion and pop culture](https://docs.google.com/presentation/d/1hP4p8iCakG0MJayNKKRYOZ1ISuoG7Tqs9bKxaspbpX4/edit?slide=id.g3891be584e6_0_743)
-- Let's talk about the "Sunflower"
 - [Time - Part 1](https://docs.google.com/presentation/d/19PwkSqhXAysGrH6OMobvcMt032uN8HgcWcS2R0IVq0Q/)
+
+
 - [My daily life](https://docs.google.com/presentation/d/1_2ESGdFNkYH0pMaLj4ACaK447TYGgTH0Yu6hJqKsppc)
 - [My family and friends](https://docs.google.com/presentation/d/1FxBSRZbG1gPbfccIK2wUp5Z1XLRPk-nPdmozx3jYdac/)
 - [Hobbies](https://docs.google.com/presentation/d/10zB0PwdCpaWo4t19QmPbmduXmiXVaFgdScyCTlsgQZQ/)
 - Ramadan Part 1 & 2
 - [Religious celebrations](https://docs.google.com/presentation/d/1COZxnc8WJVVCtfdMxFdqZ4eV7luyMBy2_I-N4_jr2Yo)
+
+# 
+- [Asmaa and Norway](https://docs.google.com/presentation/d/1s95rMw8HsHEQc7DcieCQZChl-WLnoFwAAft6z0ylb1I/)
+- [Ali and Qatar](https://docs.google.com/presentation/d/1n6hyrdMyFfs15xZ9UmFt_2TNRrKnHpJXPZ-XILoCvbM/)
+- Let's talk about the "Sunflower"
 - Dreams & Aspirations
 - Emotion
+- [5 W's](https://docs.google.com/presentation/d/1CbiBo1gqiz7uagDuyLvGbro5AXA3EgfazfQ6UYL3t-c/)
+- [Fashion and pop culture](https://docs.google.com/presentation/d/1hP4p8iCakG0MJayNKKRYOZ1ISuoG7Tqs9bKxaspbpX4/edit?slide=id.g3891be584e6_0_743)
+ 
 </details>
 
 <br/>
 
 
-- https://archive.org/details/practical-english-for-arabic-speakers/page/55/mode/2up
-- [Sample from "Palestinian Colloquial Arabic Vocabulary"](https://drive.google.com/drive/u/2/folders/1xLOzqtZt2x57Hc1YfeoewSSfvCLf4yw2)
 
 [More from Cohorts 2-3](listing.md)
 
+<br/>
+<br/>
+
+## Recent finds [Dec 2026]
+
+- https://archive.org/details/practical-english-for-arabic-speakers/page/55/mode/2up
+- [Sample from "Palestinian Colloquial Arabic Vocabulary"](https://drive.google.com/drive/u/2/folders/1xLOzqtZt2x57Hc1YfeoewSSfvCLf4yw2)
 
 
 <br/>
