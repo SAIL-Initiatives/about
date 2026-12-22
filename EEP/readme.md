@@ -67,7 +67,7 @@ Our program isn't just about helping marginalized girls learn; it’s about upho
 
 ## Registering new learners?
 
-- Cohort #2 is now closed; please email to be added to our wait list.
+- Cohort #4 is now closed; please email to be added to our wait list.
 
 
 <br/>
