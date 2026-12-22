@@ -11,7 +11,7 @@
 - [Resource Hub](materials.md)
 
 ## Empowering volunteers
-- [List of potential funding resources to support our cause](../calendar)
+- [List of potential funding resources to support our cause](https://sail-initiatives.github.io/about/calendar)
 
  
  
