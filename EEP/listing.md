@@ -1,9 +1,7 @@
 <details>
 
 
-
-
-<summary>New materials compiled for Cohort 2 [Click me]</summary>
+<summary>Select materials compiled for Cohort 2 [Click me]</summary>
 
 *(not always documented)*
 
@@ -28,7 +26,7 @@
 
 <details>
  
-<summary>Materials that can be used for Cohort 3 [Click me]</summary>
+<summary>Select materials compiled for Cohort 3 [Click me]</summary>
 
 | Which learners seen? | Topic/ Link | Notes |
 | :-- | :-- | :-- |
