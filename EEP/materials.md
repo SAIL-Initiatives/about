@@ -175,16 +175,16 @@ Examples:
 
 Many volunteers teach:
 - while multitasking
-- learners with unstable Internet / noisy background / 
+- learners with unstable Internet connectivity / noisy background from streets due to damaged homes  
 - without dual monitors
-- from shared/community spaces
+- using shared/community spaces
 - under time pressure
 
 Embedded teacher notes reduce:
 - stress/ prep time
 - tab switching
 - forgotten instructions
-- onboarding difficulty for substitute volunteers
+- on-boarding difficulty for substitute volunteers
 - ...
 
 </details>
