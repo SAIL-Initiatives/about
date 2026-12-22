@@ -97,16 +97,17 @@ https://docs.google.com/presentation/d/1ZIw9t3QYfTeGWVCOkcEpf-m2JrHpSljTepXLY2ee
 <br/>
 <br/>
 
+## Phonetics 
+- [Activities to practice phonics ](https://qqeng.net/english-for-young-learners-phonics-activities/)
+- [Analysing English Pronunciation](https://issuu.com/universitetsforlaget/docs/sider_fra_9788215050034_hannisdal_analysing_englis)
+- [Phonic-reading for easy readers](https://docs.google.com/presentation/d/1eNr56a3zgy0YYRZ1lO5SkEmKwzVA9IGKrFkaNbkoRQE)
+
+ 
 ## Recent finds [Dec 2026]
 
 - https://archive.org/details/practical-english-for-arabic-speakers/page/55/mode/2up
 - [Sample from "Palestinian Colloquial Arabic Vocabulary"](https://drive.google.com/drive/u/2/folders/1xLOzqtZt2x57Hc1YfeoewSSfvCLf4yw2)
-- [Activities to practice phonics ](https://qqeng.net/english-for-young-learners-phonics-activities/)
 
-## Phonetics 
-- [Analysing English Pronunciation](https://issuu.com/universitetsforlaget/docs/sider_fra_9788215050034_hannisdal_analysing_englis)
-- [Phonic-reading for easy readers](https://docs.google.com/presentation/d/1eNr56a3zgy0YYRZ1lO5SkEmKwzVA9IGKrFkaNbkoRQE)
- 
 <br/>
 <br/>
 <br/>
