@@ -132,9 +132,15 @@ Content - keep materials:
 - low-bandwidth
 
 <br/>
+
 <details>
 
 <summary>Click here to see more notes for slide designers</summary>
+
+## 0. Check out these templates
+
+[https://docs.google.com/presentation/d/1_Lz43OWvtzggZX35VfgF6E-CuSvi0-iSL97tE6q5O-8/template/preview
+](https://docs.google.com/presentation/d/1Y0bY1-0EEZ2J9IGIN1u92fFbCmy0NWGfTIkoZfHyRUw/)
 
 ## 1. Let an image span the entire slide vertically!
 
