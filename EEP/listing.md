@@ -11,7 +11,7 @@
 |  | [link](https://docs.google.com/presentation/d/1YjVXhZIxqW63zvPRlfrxjISnyaMRHNfXPszVa21lFL4) | Space 101 |
 | |  |
 | 2026-05 | [mixed](https://docs.google.com/presentation/d/1tDeNb7pdYdUfnQURZFP_EyAoxcd9eSpj_OKdRSRFrWQ/edit?usp=drive_web&ouid=101879712991498996519) | - Fun grammar with Prita <br/> - Map of our latest virtual room <br/> - Health 101: Symptoms |
-| 2026-05-23 | | [Floating city](https://docs.google.com/presentation/d/1XloQj7Vj_hcK-VoyZz9RCkndNaV6UNtFJw17lozGuhM/) - visual comparison & English: might vs. could vs may |
+| 2026-05-23 | | [Floating city](https://docs.google.com/presentation/d/1XloQj7Vj_hcK-VoyZz9RCkndNaV6UNtFJw17lozGuhM/) | - visual comparison & English: might vs. could vs may |
 | 2026-06-06 | [tinyurl.com/math4EEP](tinyurl.com/math4EEP) ```Math 101``` |
 | 2026-07-18 | [Msg for ZZ](https://docs.google.com/presentation/d/1DFjQUyzybnOsqrphm47qniVeNGdXszA1zLYr2tkYT6Q) | | 2026-07-18 | Ladybug homework / chat with N + M + R |
 | AI-generated | | (need to fix fonts) |
