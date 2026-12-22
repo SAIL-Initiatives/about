@@ -17,7 +17,9 @@
 | AI-generated | | (need to fix fonts) |
 | 2026-05-20 | [One Piece](https://docs.google.com/presentation/d/1b2Em1fyyCGbBUnSrmnxxjy999-ukkQZD) | - Perhaps for Learner 1 (Minecraft) + Learner 2 (Onepiece) |
 | S+JZ | [tinyurl.com/swiss-japan-1](tinyurl.com/swiss-japan-1) | - Designed for Learner 1 (Japan) + Learner 2 (Swiss) |
-
+ 
+- [Indonesian cultural heritage - Part 1](https://docs.google.com/presentation/d/1CpyQ237cdTunXj2g-SCTpTBtelroqcqT8_5SWRfWEj8/) - Under construction
+- [What is "pen pal"?](https://docs.google.com/presentation/d/1GU-nvbI3roS4tBc0xHyTlZgY0qljjTUNrqCTheJ8Ozs) ***please do not circulate; sensitive content***
 
 </details>
 
