@@ -44,14 +44,15 @@ See list below
    
 2. Reading buddy: read along a picture book with teacher
  - [Folder](https://drive.google.com/drive/folders/12Fd4r3PEO4-DSm6xSK5L2Ti6h4GrM0Hv) contains Akansha's PDF book, etc.
- - [Moon should not be compared to the sun](
-https://docs.google.com/presentation/d/1ZIw9t3QYfTeGWVCOkcEpf-m2JrHpSljTepXLY2eeshI)
+ - [Moon should NOT be compared to the sun](https://docs.google.com/presentation/d/1ZIw9t3QYfTeGWVCOkcEpf-m2JrHpSljTepXLY2eeshI)
 
  - https://www.letsreadasia.org/ 
 
+ - storyweaver.org
+ 
  - https://freekidsbook.org
 
-3. **[Asychronous mode]** Learn with a *Pen pal*: for learners wanting to meet new friends from across the globe and practice writing
+3. **[Asynchronous mode]** Learn with a *Pen pal*: for learners wanting to meet new friends from across the globe and practice writing
    
 4. Mentoring youth projects: e.g. proofreading resumes, applications 
 
