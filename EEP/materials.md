@@ -66,7 +66,7 @@ See list below
  
 <summary>Sample curriculum [Click me]</summary>
 
-*partly drawn from Cohort 1*
+*partly drawn from Cohorts 1 - 3*
 
 - [Time - Part 1](https://docs.google.com/presentation/d/19PwkSqhXAysGrH6OMobvcMt032uN8HgcWcS2R0IVq0Q/)
 - [Hobbies](https://docs.google.com/presentation/d/10zB0PwdCpaWo4t19QmPbmduXmiXVaFgdScyCTlsgQZQ/)
